@@ -1,0 +1,6 @@
+{
+  "name": "Lumina AI",
+  "description": "A futuristic AI companion for smart conversations, learning, and creative brainstorming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
